@@ -7,7 +7,7 @@ SQL Server metadata is stored in a set of sys tables, some documented and visibl
 The process is as follows:
 
 1. The Boot Page (Page 1:9) is read. The Boot Page field First Allocation Units Page (dbi_firstSysIndexes) gives the page address for the first data page of the Allocation Units table (sys.sysallocunits).
-2. Allocation Units data is loaded. This data can be used to find other system object. Using the Object Id/Index Id the First Page value points to the data location.
+2. Allocation Units data is loaded. This data can be used to find other system objects. Using the Object Id/Index Id the First Page value points to the data location.
 
 | Table           | Description                                                                  | Object Id | Index Id |
 |-----------------|------------------------------------------------------------------------------|-----------|----------|
