@@ -1,5 +1,3 @@
-ata:
-
 # Privacy Policy
 
 ## Introduction
