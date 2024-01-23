@@ -1,5 +1,3 @@
-# Privacy Policy
-
 ## Introduction
 
 We are committed to protecting your personal privacy. We have prepared this Privacy Policy to describe to you our practices regarding the personal data we would collect from users of our application.
